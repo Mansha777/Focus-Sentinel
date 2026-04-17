@@ -1,0 +1,15 @@
+{
+  "Study": {
+    "allowed_sites": [
+      "google.com",
+      "wikipedia.org",
+      "github.com",
+      "chatgpt.com"
+    ],
+    "allowed_keywords": [
+      "lecture",
+      "tutorial",
+      "course",
+      "education"  ]
+  }
+}

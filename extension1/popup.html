@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Focus Mode</title>
+</head>
+<body style="
+    font-family: system-ui;
+    padding: 12px;
+    width: 240px;
+    background: #0f172a;
+    color: white;
+">
+
+    <h3 style="margin-bottom:10px;">🧠 Focus Mode</h3>
+
+    <input id="task" placeholder="Enter task" style="
+        width:100%;
+        padding:8px;
+        border-radius:6px;
+        border:none;
+        margin-bottom:10px;
+    " />
+
+    <div style="margin-bottom:10px;">
+        <div id="timer" style="font-size:18px;">⏱ 00:00</div>
+        <div id="count" style="font-size:14px; color:#94a3b8;">🔥 0 distractions</div>
+    </div>
+
+    <button id="startBtn" style="
+        width:100%;
+        padding:8px;
+        margin-bottom:6px;
+        border:none;
+        border-radius:6px;
+        background:#22c55e;
+        color:black;
+        font-weight:bold;
+    ">Start</button>
+
+    <button id="stopBtn" style="
+        width:100%;
+        padding:8px;
+        border:none;
+        border-radius:6px;
+        background:#ef4444;
+        color:white;
+        font-weight:bold;
+    ">Stop</button>
+
+    <script src="popup.js"></script>
+</body>
+</html>

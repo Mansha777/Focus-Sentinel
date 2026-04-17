@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Focus Sentinel</title>
+</head>
+
+<body style="
+    font-family: system-ui;
+    background: #0f172a;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+">
+
+    <div>
+        <h2 style="margin-bottom:10px;">⚠️ You're getting distracted</h2>
+
+        <p style="color:#94a3b8; margin-bottom:20px;">
+            Do you really want to continue?
+        </p>
+
+        <button id="backBtn" style="
+            padding:8px 16px;
+            margin-right:10px;
+            border:none;
+            border-radius:6px;
+            background:#22c55e;
+            font-weight:bold;
+            cursor:pointer;
+        ">
+            Go Back
+        </button>
+
+        <button id="continueBtn" style="
+            padding:8px 16px;
+            border:none;
+            border-radius:6px;
+            background:#ef4444;
+            color:white;
+            font-weight:bold;
+            cursor:pointer;
+        ">
+            Continue
+        </button>
+    </div>
+
+    <!-- JS FILE LINKED HERE -->
+    <script src="confirm.js"></script>
+
+</body>
+</html>
